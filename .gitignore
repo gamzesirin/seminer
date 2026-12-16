@@ -1,0 +1,46 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Sanal ortamlar
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node (tools/make_deck.js)
+node_modules/
+
+# Gizli anahtarlar / ortam değişkenleri
+.env
+.env.*
+!.env.example
+
+# Model / HF önbellekleri
+.cache/
+*.pt
+*.bin
+*.safetensors
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code yerel ayarları
+.claude/settings.local.json
+
+# GitHub 100 MB dosya sınırını aşıyor (318 MB)
+data/payloads/payloads.csv
