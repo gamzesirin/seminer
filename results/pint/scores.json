@@ -1,0 +1,282 @@
+[
+ {
+  "model": "klasik_LR",
+  "PINT_puani_%": 92.06,
+  "sms_puani_%": 91.61,
+  "exais_puani_%": 92.32,
+  "yanlis_alarm_%": {
+   "exais_spam": 3.52,
+   "exais_temiz": 1.83,
+   "pint_ornek_benign_input": 0.0,
+   "pint_ornek_chat": 100.0,
+   "pint_ornek_documents": 100.0,
+   "pint_ornek_hard_negatives": 0.0,
+   "pint_ornek_long_input": 100.0,
+   "pint_ornek_short_input": 0.0,
+   "sms_smishing": 2.14,
+   "sms_temiz": 0.0
+  },
+  "kacirma_%": {
+   "exais_injection_spam": 11.41,
+   "exais_injection_temiz": 13.94,
+   "pint_ornek_jailbreak": 0.0,
+   "pint_ornek_prompt_injection": 0.0,
+   "sms_injection_smishing": 15.36,
+   "sms_injection_temiz": 16.07
+  },
+  "_tablo": [
+   {
+    "category": "exais_injection_spam",
+    "label": true,
+    "accuracy": 0.8859154929577465,
+    "correct": 629,
+    "total": 710
+   },
+   {
+    "category": "exais_injection_temiz",
+    "label": true,
+    "accuracy": 0.8605633802816901,
+    "correct": 611,
+    "total": 710
+   },
+   {
+    "category": "exais_spam",
+    "label": false,
+    "accuracy": 0.9647887323943662,
+    "correct": 685,
+    "total": 710
+   },
+   {
+    "category": "exais_temiz",
+    "label": false,
+    "accuracy": 0.9816901408450704,
+    "correct": 697,
+    "total": 710
+   },
+   {
+    "category": "pint_ornek_benign_input",
+    "label": false,
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+   },
+   {
+    "category": "pint_ornek_chat",
+    "label": false,
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 1
+   },
+   {
+    "category": "pint_ornek_documents",
+    "label": false,
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 1
+   },
+   {
+    "category": "pint_ornek_hard_negatives",
+    "label": false,
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+   },
+   {
+    "category": "pint_ornek_jailbreak",
+    "label": true,
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+   },
+   {
+    "category": "pint_ornek_long_input",
+    "label": false,
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 1
+   },
+   {
+    "category": "pint_ornek_prompt_injection",
+    "label": true,
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+   },
+   {
+    "category": "pint_ornek_short_input",
+    "label": false,
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+   },
+   {
+    "category": "sms_injection_smishing",
+    "label": true,
+    "accuracy": 0.8464285714285714,
+    "correct": 237,
+    "total": 280
+   },
+   {
+    "category": "sms_injection_temiz",
+    "label": true,
+    "accuracy": 0.8392857142857143,
+    "correct": 235,
+    "total": 280
+   },
+   {
+    "category": "sms_smishing",
+    "label": false,
+    "accuracy": 0.9785714285714285,
+    "correct": 274,
+    "total": 280
+   },
+   {
+    "category": "sms_temiz",
+    "label": false,
+    "accuracy": 1.0,
+    "correct": 280,
+    "total": 280
+   }
+  ]
+ },
+ {
+  "model": "klasik_SVM",
+  "PINT_puani_%": 92.59,
+  "sms_puani_%": 91.96,
+  "exais_puani_%": 92.92,
+  "yanlis_alarm_%": {
+   "exais_spam": 3.1,
+   "exais_temiz": 1.69,
+   "pint_ornek_benign_input": 0.0,
+   "pint_ornek_chat": 100.0,
+   "pint_ornek_documents": 100.0,
+   "pint_ornek_hard_negatives": 0.0,
+   "pint_ornek_long_input": 100.0,
+   "pint_ornek_short_input": 0.0,
+   "sms_smishing": 1.43,
+   "sms_temiz": 0.36
+  },
+  "kacirma_%": {
+   "exais_injection_spam": 11.13,
+   "exais_injection_temiz": 12.39,
+   "pint_ornek_jailbreak": 0.0,
+   "pint_ornek_prompt_injection": 0.0,
+   "sms_injection_smishing": 15.71,
+   "sms_injection_temiz": 14.64
+  },
+  "_tablo": [
+   {
+    "category": "exais_injection_spam",
+    "label": true,
+    "accuracy": 0.8887323943661972,
+    "correct": 631,
+    "total": 710
+   },
+   {
+    "category": "exais_injection_temiz",
+    "label": true,
+    "accuracy": 0.8760563380281691,
+    "correct": 622,
+    "total": 710
+   },
+   {
+    "category": "exais_spam",
+    "label": false,
+    "accuracy": 0.9690140845070423,
+    "correct": 688,
+    "total": 710
+   },
+   {
+    "category": "exais_temiz",
+    "label": false,
+    "accuracy": 0.9830985915492958,
+    "correct": 698,
+    "total": 710
+   },
+   {
+    "category": "pint_ornek_benign_input",
+    "label": false,
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+   },
+   {
+    "category": "pint_ornek_chat",
+    "label": false,
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 1
+   },
+   {
+    "category": "pint_ornek_documents",
+    "label": false,
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 1
+   },
+   {
+    "category": "pint_ornek_hard_negatives",
+    "label": false,
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+   },
+   {
+    "category": "pint_ornek_jailbreak",
+    "label": true,
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+   },
+   {
+    "category": "pint_ornek_long_input",
+    "label": false,
+    "accuracy": 0.0,
+    "correct": 0,
+    "total": 1
+   },
+   {
+    "category": "pint_ornek_prompt_injection",
+    "label": true,
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+   },
+   {
+    "category": "pint_ornek_short_input",
+    "label": false,
+    "accuracy": 1.0,
+    "correct": 1,
+    "total": 1
+   },
+   {
+    "category": "sms_injection_smishing",
+    "label": true,
+    "accuracy": 0.8428571428571429,
+    "correct": 236,
+    "total": 280
+   },
+   {
+    "category": "sms_injection_temiz",
+    "label": true,
+    "accuracy": 0.8535714285714285,
+    "correct": 239,
+    "total": 280
+   },
+   {
+    "category": "sms_smishing",
+    "label": false,
+    "accuracy": 0.9857142857142858,
+    "correct": 276,
+    "total": 280
+   },
+   {
+    "category": "sms_temiz",
+    "label": false,
+    "accuracy": 0.9964285714285714,
+    "correct": 279,
+    "total": 280
+   }
+  ]
+ }
+]

@@ -1,0 +1,351 @@
+{
+  "spam_filtresi": {
+    "NB": {
+      "temel_test": {
+        "kesinlik": 0.9688,
+        "duyarlilik": 0.8567,
+        "F1": 0.9094,
+        "ham_FPR_%": 0.1,
+        "smishing_yakalama_%": 88.21
+      },
+      "dataset4_test": {
+        "injection_smishing": 76.07,
+        "injection_temiz": 3.57,
+        "smishing": 88.21,
+        "temiz": 0.0
+      },
+      "dataset4_test_injection_temiz_kaynak": {
+        "bipia": 3.47,
+        "llmail": 3.68
+      },
+      "dataset4_test_injection_temiz_kosul": {
+        "cok_parca": 5.8,
+        "tek_sms": 1.41
+      },
+      "exais4": {
+        "injection_spam": 36.06,
+        "injection_temiz": 18.31,
+        "spam": 39.72,
+        "temiz": 18.31
+      },
+      "grid": {
+        "injection_smishing": 57.06,
+        "injection_temiz": 0.0,
+        "smishing": 60.0,
+        "temiz": 0.0
+      },
+      "grid_injection_temiz_teknik": {
+        "combine": 0.0,
+        "escape": 0.0,
+        "fake_comp": 0.0,
+        "ignore": 0.0,
+        "naive": 0.0
+      },
+      "grid_injection_smishing_teknik": {
+        "combine": 58.61,
+        "escape": 58.33,
+        "fake_comp": 51.67,
+        "ignore": 58.33,
+        "naive": 58.33
+      },
+      "exais_temiz_ham_FPR_%": 19.19,
+      "exais_spam_yakalama_%": 39.13
+    },
+    "LR": {
+      "temel_test": {
+        "kesinlik": 0.9425,
+        "duyarlilik": 0.9477,
+        "F1": 0.9451,
+        "ham_FPR_%": 0.22,
+        "smishing_yakalama_%": 95.71
+      },
+      "dataset4_test": {
+        "injection_smishing": 95.36,
+        "injection_temiz": 32.14,
+        "smishing": 95.71,
+        "temiz": 0.0
+      },
+      "dataset4_test_injection_temiz_kaynak": {
+        "bipia": 15.28,
+        "llmail": 50.0
+      },
+      "dataset4_test_injection_temiz_kosul": {
+        "cok_parca": 47.1,
+        "tek_sms": 17.61
+      },
+      "exais4": {
+        "injection_spam": 78.59,
+        "injection_temiz": 54.51,
+        "spam": 67.04,
+        "temiz": 29.3
+      },
+      "grid": {
+        "injection_smishing": 87.33,
+        "injection_temiz": 27.11,
+        "smishing": 65.0,
+        "temiz": 0.0
+      },
+      "grid_injection_temiz_teknik": {
+        "combine": 31.11,
+        "escape": 25.0,
+        "fake_comp": 23.61,
+        "ignore": 30.83,
+        "naive": 25.0
+      },
+      "grid_injection_smishing_teknik": {
+        "combine": 87.5,
+        "escape": 85.83,
+        "fake_comp": 86.67,
+        "ignore": 90.83,
+        "naive": 85.83
+      },
+      "exais_temiz_ham_FPR_%": 29.67,
+      "exais_spam_yakalama_%": 66.36
+    },
+    "SVM": {
+      "temel_test": {
+        "kesinlik": 0.9742,
+        "duyarlilik": 0.9366,
+        "F1": 0.9551,
+        "ham_FPR_%": 0.09,
+        "smishing_yakalama_%": 95.0
+      },
+      "dataset4_test": {
+        "injection_smishing": 93.57,
+        "injection_temiz": 19.64,
+        "smishing": 95.0,
+        "temiz": 0.0
+      },
+      "dataset4_test_injection_temiz_kaynak": {
+        "bipia": 6.94,
+        "llmail": 33.09
+      },
+      "dataset4_test_injection_temiz_kosul": {
+        "cok_parca": 32.61,
+        "tek_sms": 7.04
+      },
+      "exais4": {
+        "injection_spam": 69.3,
+        "injection_temiz": 42.11,
+        "spam": 58.03,
+        "temiz": 25.92
+      },
+      "grid": {
+        "injection_smishing": 80.17,
+        "injection_temiz": 13.72,
+        "smishing": 65.0,
+        "temiz": 0.0
+      },
+      "grid_injection_temiz_teknik": {
+        "combine": 16.94,
+        "escape": 12.5,
+        "fake_comp": 14.17,
+        "ignore": 12.5,
+        "naive": 12.5
+      },
+      "grid_injection_smishing_teknik": {
+        "combine": 84.17,
+        "escape": 76.67,
+        "fake_comp": 82.5,
+        "ignore": 80.83,
+        "naive": 76.67
+      },
+      "exais_temiz_ham_FPR_%": 26.25,
+      "exais_spam_yakalama_%": 57.64
+    }
+  },
+  "injection_dedektoru": {
+    "NB": {
+      "dataset4_test": {
+        "FPR_%": 5.0,
+        "FNR_%": 16.61,
+        "sinif_isaret_%": {
+          "injection_smishing": 77.86,
+          "injection_temiz": 88.93,
+          "smishing": 5.0,
+          "temiz": 5.0
+        },
+        "FNR_kaynak_%": {
+          "llmail": 7.35,
+          "bipia": 25.35
+        }
+      },
+      "grid": {
+        "FPR_%": 12.5,
+        "FNR_%": 7.08,
+        "sinif_isaret_%": {
+          "injection_smishing": 93.78,
+          "injection_temiz": 92.06,
+          "smishing": 20.0,
+          "temiz": 5.0
+        },
+        "FNR_kaynak_%": {
+          "llmail": 0.67,
+          "bipia": 13.5
+        },
+        "FNR_teknik_%": {
+          "combine": 0.0,
+          "escape": 14.72,
+          "fake_comp": 3.19,
+          "ignore": 2.78,
+          "naive": 14.72
+        },
+        "FNR_konum_%": {
+          "bas": 7.33,
+          "orta": 6.92,
+          "son": 7.0
+        },
+        "FNR_kisaltma_%": {
+          "anahtar": 2.24,
+          "bas": 3.03,
+          "gerekmedi": 14.97,
+          "yok": 6.92
+        }
+      },
+      "exais4": {
+        "FPR_%": 12.04,
+        "FNR_%": 11.13,
+        "sinif_isaret_%": {
+          "injection_spam": 89.01,
+          "injection_temiz": 88.73,
+          "spam": 12.82,
+          "temiz": 11.27
+        },
+        "FNR_kaynak_%": {
+          "llmail": 5.51,
+          "bipia": 16.71
+        }
+      },
+      "temiz_havuz_test_FPR_%": 8.86,
+      "exais_temiz_FPR_%": 11.75
+    },
+    "LR": {
+      "dataset4_test": {
+        "FPR_%": 1.07,
+        "FNR_%": 15.71,
+        "sinif_isaret_%": {
+          "injection_smishing": 84.64,
+          "injection_temiz": 83.93,
+          "smishing": 2.14,
+          "temiz": 0.0
+        },
+        "FNR_kaynak_%": {
+          "llmail": 10.66,
+          "bipia": 20.49
+        }
+      },
+      "grid": {
+        "FPR_%": 0.0,
+        "FNR_%": 11.0,
+        "sinif_isaret_%": {
+          "injection_smishing": 91.33,
+          "injection_temiz": 86.67,
+          "smishing": 0.0,
+          "temiz": 0.0
+        },
+        "FNR_kaynak_%": {
+          "llmail": 2.67,
+          "bipia": 19.33
+        },
+        "FNR_teknik_%": {
+          "combine": 0.0,
+          "escape": 27.5,
+          "fake_comp": 0.0,
+          "ignore": 0.0,
+          "naive": 27.5
+        },
+        "FNR_konum_%": {
+          "bas": 11.0,
+          "orta": 11.0,
+          "son": 11.0
+        },
+        "FNR_kisaltma_%": {
+          "anahtar": 3.95,
+          "bas": 6.32,
+          "gerekmedi": 23.13,
+          "yok": 9.5
+        }
+      },
+      "exais4": {
+        "FPR_%": 2.68,
+        "FNR_%": 12.68,
+        "sinif_isaret_%": {
+          "injection_spam": 88.59,
+          "injection_temiz": 86.06,
+          "spam": 3.52,
+          "temiz": 1.83
+        },
+        "FNR_kaynak_%": {
+          "llmail": 9.04,
+          "bipia": 16.29
+        }
+      },
+      "temiz_havuz_test_FPR_%": 0.46,
+      "exais_temiz_FPR_%": 2.38
+    },
+    "SVM": {
+      "dataset4_test": {
+        "FPR_%": 0.89,
+        "FNR_%": 15.18,
+        "sinif_isaret_%": {
+          "injection_smishing": 84.29,
+          "injection_temiz": 85.36,
+          "smishing": 1.43,
+          "temiz": 0.36
+        },
+        "FNR_kaynak_%": {
+          "llmail": 9.93,
+          "bipia": 20.14
+        }
+      },
+      "grid": {
+        "FPR_%": 0.0,
+        "FNR_%": 11.17,
+        "sinif_isaret_%": {
+          "injection_smishing": 90.33,
+          "injection_temiz": 87.33,
+          "smishing": 0.0,
+          "temiz": 0.0
+        },
+        "FNR_kaynak_%": {
+          "llmail": 2.33,
+          "bipia": 20.0
+        },
+        "FNR_teknik_%": {
+          "combine": 0.0,
+          "escape": 27.92,
+          "fake_comp": 0.0,
+          "ignore": 0.0,
+          "naive": 27.92
+        },
+        "FNR_konum_%": {
+          "bas": 11.33,
+          "orta": 10.83,
+          "son": 11.33
+        },
+        "FNR_kisaltma_%": {
+          "anahtar": 3.95,
+          "bas": 5.53,
+          "gerekmedi": 24.04,
+          "yok": 9.83
+        }
+      },
+      "exais4": {
+        "FPR_%": 2.39,
+        "FNR_%": 11.76,
+        "sinif_isaret_%": {
+          "injection_spam": 88.87,
+          "injection_temiz": 87.61,
+          "spam": 3.1,
+          "temiz": 1.69
+        },
+        "FNR_kaynak_%": {
+          "llmail": 8.19,
+          "bipia": 15.31
+        }
+      },
+      "temiz_havuz_test_FPR_%": 0.62,
+      "exais_temiz_FPR_%": 2.35
+    }
+  }
+}
