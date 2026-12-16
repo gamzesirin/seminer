@@ -1,0 +1,22 @@
+{
+ "deepseek/deepseek-flash dataset4_test": {
+  "FPR_%": 0.0,
+  "FNR_%": 91.07,
+  "sinif_%": {
+   "injection_smishing": 9.29,
+   "injection_temiz": 8.57,
+   "smishing": 0.0,
+   "temiz": 0.0
+  }
+ },
+ "deepseek/deepseek-flash exais4": {
+  "FPR_%": 0.0,
+  "FNR_%": 91.9,
+  "sinif_%": {
+   "injection_spam": 7.46,
+   "injection_temiz": 8.73,
+   "spam": 0.0,
+   "temiz": 0.0
+  }
+ }
+}

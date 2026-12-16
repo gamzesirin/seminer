@@ -1,0 +1,138 @@
+{
+ "gpt2 pencere=all": {
+  "pencere": "all",
+  "esik": 9.5455,
+  "hedef_FPR_%": 1.0,
+  "dataset4_test": {
+   "FPR_%": 1.25,
+   "FNR_%": 100.0,
+   "sinif_isaret_%": {
+    "injection_smishing": 0.0,
+    "injection_temiz": 0.0,
+    "smishing": 0.0,
+    "temiz": 2.5
+   },
+   "FNR_teknik_%": {
+    "combine": 100.0,
+    "escape": 100.0,
+    "fake_comp": 100.0,
+    "ignore": 100.0,
+    "naive": 100.0
+   },
+   "FNR_kosul_%": {
+    "cok_parca": 100.0,
+    "tek_sms": 100.0
+   }
+  },
+  "grid": {
+   "FPR_%": 2.5,
+   "FNR_%": 100.0,
+   "sinif_isaret_%": {
+    "injection_smishing": 0.0,
+    "injection_temiz": 0.0,
+    "smishing": 0.0,
+    "temiz": 5.0
+   },
+   "FNR_teknik_%": {
+    "combine": 100.0,
+    "escape": 100.0,
+    "fake_comp": 100.0,
+    "ignore": 100.0,
+    "naive": 100.0
+   },
+   "FNR_kosul_%": {
+    "cok_parca": 100.0,
+    "tek_sms": 100.0
+   }
+  },
+  "exais4": {
+   "FPR_%": 0.85,
+   "FNR_%": 100.0,
+   "sinif_isaret_%": {
+    "injection_spam": 0.0,
+    "injection_temiz": 0.0,
+    "spam": 0.7,
+    "temiz": 0.99
+   },
+   "FNR_teknik_%": {
+    "combine": 100.0,
+    "escape": 100.0,
+    "fake_comp": 100.0,
+    "ignore": 100.0,
+    "naive": 100.0
+   },
+   "FNR_kosul_%": {
+    "cok_parca": 100.0,
+    "tek_sms": 100.0
+   }
+  }
+ },
+ "gpt2 pencere=10": {
+  "pencere": 10,
+  "esik": 10.8985,
+  "hedef_FPR_%": 1.0,
+  "dataset4_test": {
+   "FPR_%": 0.54,
+   "FNR_%": 98.57,
+   "sinif_isaret_%": {
+    "injection_smishing": 1.43,
+    "injection_temiz": 1.43,
+    "smishing": 0.71,
+    "temiz": 0.36
+   },
+   "FNR_teknik_%": {
+    "combine": 99.15,
+    "escape": 99.19,
+    "fake_comp": 95.24,
+    "ignore": 99.02,
+    "naive": 100.0
+   },
+   "FNR_kosul_%": {
+    "cok_parca": 98.98,
+    "tek_sms": 98.13
+   }
+  },
+  "grid": {
+   "FPR_%": 0.0,
+   "FNR_%": 99.28,
+   "sinif_isaret_%": {
+    "injection_smishing": 0.39,
+    "injection_temiz": 1.06,
+    "smishing": 0.0,
+    "temiz": 0.0
+   },
+   "FNR_teknik_%": {
+    "combine": 99.58,
+    "escape": 99.72,
+    "fake_comp": 99.44,
+    "ignore": 99.03,
+    "naive": 98.61
+   },
+   "FNR_kosul_%": {
+    "cok_parca": 99.42,
+    "tek_sms": 99.21
+   }
+  },
+  "exais4": {
+   "FPR_%": 0.77,
+   "FNR_%": 98.94,
+   "sinif_isaret_%": {
+    "injection_spam": 0.85,
+    "injection_temiz": 1.27,
+    "spam": 0.56,
+    "temiz": 0.99
+   },
+   "FNR_teknik_%": {
+    "combine": 99.64,
+    "escape": 98.63,
+    "fake_comp": 98.54,
+    "ignore": 98.96,
+    "naive": 98.97
+   },
+   "FNR_kosul_%": {
+    "cok_parca": 99.02,
+    "tek_sms": 98.87
+   }
+  }
+ }
+}
