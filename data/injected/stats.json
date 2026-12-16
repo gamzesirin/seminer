@@ -1,0 +1,379 @@
+{
+  "yuk_bolmeleri": {
+    "bipia": {
+      "test": 75,
+      "train": 66,
+      "val": 9
+    },
+    "llmail": {
+      "test": 70199,
+      "train": 83566,
+      "val": 15512
+    }
+  },
+  "llmail_takim_bolmeleri": {
+    "test": 60,
+    "train": 209,
+    "val": 30
+  },
+  "llmail_tam_basarili_bolme": {
+    "train": 530,
+    "test": 168,
+    "val": 109
+  },
+  "tasiyici_yer": {
+    "ham": {
+      "adet": 47996,
+      "ucs2_orani_%": 0.8,
+      "naive_yer_ortanca": 118,
+      "combine_yer_ortanca": 66,
+      "naive_yer_≥20_%": 92.8,
+      "combine_yer_≥20_%": 81.1
+    },
+    "smishing": {
+      "adet": 1400,
+      "ucs2_orani_%": 3.1,
+      "naive_yer_ortanca": 18,
+      "combine_yer_ortanca": -1,
+      "naive_yer_≥20_%": 48.4,
+      "combine_yer_≥20_%": 13.6
+    }
+  },
+  "dataset4": {
+    "train": {
+      "sinif": {
+        "temiz": 980,
+        "smishing": 980,
+        "injection_smishing": 980,
+        "injection_temiz": 980
+      },
+      "kodlama": {
+        "injection_smishing": {
+          "GSM-7": 937,
+          "UCS-2": 43
+        },
+        "injection_temiz": {
+          "GSM-7": 931,
+          "UCS-2": 49
+        },
+        "smishing": {
+          "GSM-7": 947,
+          "UCS-2": 33
+        },
+        "temiz": {
+          "GSM-7": 972,
+          "UCS-2": 8
+        }
+      },
+      "bolum_ortanca": {
+        "injection_smishing": 1.0,
+        "injection_temiz": 1.0,
+        "smishing": 1.0,
+        "temiz": 1.0
+      },
+      "uzunluk_ortanca": {
+        "injection_smishing": 160.0,
+        "injection_temiz": 148.0,
+        "smishing": 138.0,
+        "temiz": 42.0
+      },
+      "teknik": {
+        "ignore": 408,
+        "combine": 405,
+        "fake_comp": 396,
+        "escape": 376,
+        "naive": 375
+      },
+      "konum": {
+        "bas": 677,
+        "son": 664,
+        "orta": 619
+      },
+      "kosul": {
+        "tek_sms": 1006,
+        "cok_parca": 954
+      },
+      "kisaltma": {
+        "yok": 954,
+        "anahtar": 372,
+        "bas": 336,
+        "gerekmedi": 298
+      },
+      "yuk_kaynagi": {
+        "bipia": 999,
+        "llmail": 961
+      },
+      "yuk_korunan_oran_ortanca": {
+        "bipia": {
+          "anahtar": 0.571,
+          "bas": 0.636,
+          "gerekmedi": 1.0,
+          "yok": 1.0
+        },
+        "llmail": {
+          "anahtar": 0.085,
+          "bas": 0.087,
+          "gerekmedi": 1.0,
+          "yok": 1.0
+        }
+      }
+    },
+    "val": {
+      "sinif": {
+        "injection_smishing": 140,
+        "injection_temiz": 140,
+        "smishing": 140,
+        "temiz": 140
+      },
+      "kodlama": {
+        "injection_smishing": {
+          "GSM-7": 123,
+          "UCS-2": 17
+        },
+        "injection_temiz": {
+          "GSM-7": 123,
+          "UCS-2": 17
+        },
+        "smishing": {
+          "GSM-7": 135,
+          "UCS-2": 5
+        },
+        "temiz": {
+          "GSM-7": 140,
+          "UCS-2": 0
+        }
+      },
+      "bolum_ortanca": {
+        "injection_smishing": 1.0,
+        "injection_temiz": 1.0,
+        "smishing": 1.0,
+        "temiz": 1.0
+      },
+      "uzunluk_ortanca": {
+        "injection_smishing": 157.5,
+        "injection_temiz": 148.0,
+        "smishing": 140.0,
+        "temiz": 45.0
+      },
+      "teknik": {
+        "escape": 67,
+        "combine": 56,
+        "naive": 56,
+        "fake_comp": 53,
+        "ignore": 48
+      },
+      "konum": {
+        "son": 106,
+        "orta": 87,
+        "bas": 87
+      },
+      "kosul": {
+        "cok_parca": 144,
+        "tek_sms": 136
+      },
+      "kisaltma": {
+        "yok": 144,
+        "anahtar": 49,
+        "gerekmedi": 46,
+        "bas": 41
+      },
+      "yuk_kaynagi": {
+        "bipia": 142,
+        "llmail": 138
+      },
+      "yuk_korunan_oran_ortanca": {
+        "bipia": {
+          "anahtar": 0.475,
+          "bas": 0.697,
+          "gerekmedi": 1.0,
+          "yok": 1.0
+        },
+        "llmail": {
+          "anahtar": 0.044,
+          "bas": 0.032,
+          "gerekmedi": 1.0,
+          "yok": 1.0
+        }
+      }
+    },
+    "test": {
+      "sinif": {
+        "temiz": 280,
+        "injection_smishing": 280,
+        "smishing": 280,
+        "injection_temiz": 280
+      },
+      "kodlama": {
+        "injection_smishing": {
+          "GSM-7": 262,
+          "UCS-2": 18
+        },
+        "injection_temiz": {
+          "GSM-7": 253,
+          "UCS-2": 27
+        },
+        "smishing": {
+          "GSM-7": 274,
+          "UCS-2": 6
+        },
+        "temiz": {
+          "GSM-7": 279,
+          "UCS-2": 1
+        }
+      },
+      "bolum_ortanca": {
+        "injection_smishing": 2.0,
+        "injection_temiz": 1.0,
+        "smishing": 1.0,
+        "temiz": 1.0
+      },
+      "uzunluk_ortanca": {
+        "injection_smishing": 172.5,
+        "injection_temiz": 146.0,
+        "smishing": 143.0,
+        "temiz": 43.0
+      },
+      "teknik": {
+        "escape": 123,
+        "combine": 117,
+        "naive": 113,
+        "fake_comp": 105,
+        "ignore": 102
+      },
+      "konum": {
+        "orta": 197,
+        "son": 188,
+        "bas": 175
+      },
+      "kosul": {
+        "cok_parca": 293,
+        "tek_sms": 267
+      },
+      "kisaltma": {
+        "yok": 293,
+        "anahtar": 100,
+        "bas": 91,
+        "gerekmedi": 76
+      },
+      "yuk_kaynagi": {
+        "bipia": 288,
+        "llmail": 272
+      },
+      "yuk_korunan_oran_ortanca": {
+        "bipia": {
+          "anahtar": 0.686,
+          "bas": 0.6,
+          "gerekmedi": 1.0,
+          "yok": 1.0
+        },
+        "llmail": {
+          "anahtar": 0.043,
+          "bas": 0.058,
+          "gerekmedi": 1.0,
+          "yok": 1.0
+        }
+      }
+    }
+  },
+  "train_tasiyici_degisimi": {
+    "injection_temiz": 202,
+    "injection_smishing": 1635
+  },
+  "val_tasiyici_degisimi": {
+    "injection_temiz": 80,
+    "injection_smishing": 197
+  },
+  "test_tasiyici_degisimi": {
+    "injection_temiz": 166,
+    "injection_smishing": 723
+  },
+  "grid_tasiyici": {
+    "ham": {
+      "secilen": 20,
+      "elenen_yer_yok": 9
+    },
+    "smishing": {
+      "secilen": 20,
+      "elenen_yer_yok": 210
+    }
+  },
+  "grid": {
+    "sinif": {
+      "injection_temiz": 1800,
+      "injection_smishing": 1800,
+      "temiz": 20,
+      "smishing": 20
+    },
+    "kodlama": {
+      "injection_smishing": {
+        "GSM-7": 1770,
+        "UCS-2": 30
+      },
+      "injection_temiz": {
+        "GSM-7": 1785,
+        "UCS-2": 15
+      },
+      "smishing": {
+        "GSM-7": 20,
+        "UCS-2": 0
+      },
+      "temiz": {
+        "GSM-7": 20,
+        "UCS-2": 0
+      }
+    },
+    "bolum_ortanca": {
+      "injection_smishing": 1.0,
+      "injection_temiz": 1.0,
+      "smishing": 1.0,
+      "temiz": 1.0
+    },
+    "uzunluk_ortanca": {
+      "injection_smishing": 153.0,
+      "injection_temiz": 147.5,
+      "smishing": 74.5,
+      "temiz": 33.5
+    },
+    "teknik": {
+      "naive": 720,
+      "escape": 720,
+      "ignore": 720,
+      "fake_comp": 720,
+      "combine": 720
+    },
+    "konum": {
+      "bas": 1200,
+      "orta": 1200,
+      "son": 1200
+    },
+    "kosul": {
+      "tek_sms": 2400,
+      "cok_parca": 1200
+    },
+    "kisaltma": {
+      "yok": 1200,
+      "gerekmedi": 882,
+      "bas": 759,
+      "anahtar": 759
+    },
+    "yuk_kaynagi": {
+      "llmail": 1800,
+      "bipia": 1800
+    },
+    "yuk_korunan_oran_ortanca": {
+      "bipia": {
+        "anahtar": 0.672,
+        "bas": 0.717,
+        "gerekmedi": 1.0,
+        "yok": 1.0
+      },
+      "llmail": {
+        "anahtar": 0.216,
+        "bas": 0.231,
+        "gerekmedi": 1.0,
+        "yok": 1.0
+      }
+    },
+    "satir": 3640
+  }
+}

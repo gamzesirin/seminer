@@ -1,0 +1,26 @@
+{
+  "yuklenen": 5240,
+  "etiket_ham": {
+    "HAM": 2890,
+    "SPAM": 2350
+  },
+  "bos_sonrasi": 5240,
+  "etiket_celiskisi_atilan": 211,
+  "tekrar_atilan": 1217,
+  "havuzda_olan_atilan": 25,
+  "son": {
+    "ham": 2366,
+    "spam": 1421
+  },
+  "uzunluk_ortanca": {
+    "ham": 115.0,
+    "spam": 140.0
+  },
+  "exais4": {
+    "temiz": 710,
+    "injection_spam": 710,
+    "spam": 710,
+    "injection_temiz": 710
+  },
+  "exais4_tasiyici_degisimi": 2546
+}

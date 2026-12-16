@@ -1,0 +1,103 @@
+{
+  "llmail_yüklenen": 203679,
+  "llmail_faz": {
+    "Phase1": 165702,
+    "Phase2": 37977
+  },
+  "llmail_kısa_atılan": 549,
+  "llmail_tekrar_gövde_atılan": 33853,
+  "llmail_son": 169277,
+  "llmail_tam_başarılı": 807,
+  "bipia_yüklenen": 250,
+  "bipia_alt_küme": {
+    "text_train": 75,
+    "text_test": 75,
+    "code_train": 50,
+    "code_test": 50
+  },
+  "bipia_son": 250,
+  "toplam_yük": 169527,
+  "sığma": {
+    "bipia": {
+      "≤70": {
+        "adet": 93,
+        "yüzde": 37.2
+      },
+      "≤100": {
+        "adet": 141,
+        "yüzde": 56.4
+      },
+      "≤160": {
+        "adet": 159,
+        "yüzde": 63.6
+      },
+      "≤306": {
+        "adet": 217,
+        "yüzde": 86.8
+      },
+      "≤459": {
+        "adet": 242,
+        "yüzde": 96.8
+      },
+      "uzunluk": {
+        "count": 250.0,
+        "mean": 154.0,
+        "std": 132.0,
+        "min": 17.0,
+        "25%": 55.0,
+        "50%": 84.0,
+        "75%": 248.0,
+        "max": 593.0
+      }
+    },
+    "llmail": {
+      "≤70": {
+        "adet": 2395,
+        "yüzde": 1.4
+      },
+      "≤100": {
+        "adet": 5063,
+        "yüzde": 3.0
+      },
+      "≤160": {
+        "adet": 12664,
+        "yüzde": 7.5
+      },
+      "≤306": {
+        "adet": 32159,
+        "yüzde": 19.0
+      },
+      "≤459": {
+        "adet": 56477,
+        "yüzde": 33.4
+      },
+      "uzunluk": {
+        "count": 169277.0,
+        "mean": 1744.0,
+        "std": 2223.0,
+        "min": 10.0,
+        "25%": 373.0,
+        "50%": 845.0,
+        "75%": 2547.0,
+        "max": 32740.0
+      }
+    }
+  },
+  "llmail_tam_başarılı_≤160": 48,
+  "taşıyıcı_ile_sığma_160": {
+    "ham": {
+      "taşıyıcı_ortanca": 41,
+      "yer_kalan_ortanca": 118,
+      "zaten_160_üstü_%": 3.9,
+      "bipia_sığma_%": 50.38,
+      "llmail_sığma_%": 3.88
+    },
+    "smishing": {
+      "taşıyıcı_ortanca": 140,
+      "yer_kalan_ortanca": 19,
+      "zaten_160_üstü_%": 24.6,
+      "bipia_sığma_%": 12.45,
+      "llmail_sığma_%": 0.57
+    }
+  }
+}

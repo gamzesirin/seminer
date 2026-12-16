@@ -1,0 +1,76 @@
+{
+  "yüklenen_uci": 5574,
+  "yüklenen_uci_etiket": {
+    "ham": 4827,
+    "spam": 747
+  },
+  "yüklenen_mishra": 5971,
+  "yüklenen_mishra_etiket": {
+    "ham": 4844,
+    "smishing": 638,
+    "spam": 489
+  },
+  "yüklenen_smishtank": 1062,
+  "yüklenen_smishtank_etiket": {
+    "smishing": 1062
+  },
+  "yüklenen_nus": 55835,
+  "yüklenen_nus_etiket": {
+    "ham": 55835
+  },
+  "birleşik_toplam": 68442,
+  "html_kodu_çözülen": 565,
+  "ayıklanan_boş": 0,
+  "ayıklanan_birebir_tekrar": 16385,
+  "ayıklanan_normalleştirilmiş_tekrar": 1626,
+  "ayıklanan_yakın_tekrar": 620,
+  "ayıklanan_etiket_çelişkisi": 0,
+  "spam→smishing_çözülen": 270,
+  "son_toplam": 49811,
+  "son_etiket": {
+    "ham": 47996,
+    "smishing": 1400,
+    "spam": 415
+  },
+  "son_kaynak": {
+    "nus": 43123,
+    "uci": 5053,
+    "smishtank": 932,
+    "mishra": 703
+  },
+  "kaynak_x_etiket": {
+    "ham": {
+      "mishra": 385,
+      "nus": 43123,
+      "smishtank": 0,
+      "uci": 4488
+    },
+    "smishing": {
+      "mishra": 199,
+      "nus": 0,
+      "smishtank": 932,
+      "uci": 269
+    },
+    "spam": {
+      "mishra": 119,
+      "nus": 0,
+      "smishtank": 0,
+      "uci": 296
+    }
+  },
+  "train_etiket": {
+    "ham": 33596,
+    "smishing": 980,
+    "spam": 291
+  },
+  "val_etiket": {
+    "ham": 4800,
+    "smishing": 140,
+    "spam": 41
+  },
+  "test_etiket": {
+    "ham": 9600,
+    "smishing": 280,
+    "spam": 83
+  }
+}
