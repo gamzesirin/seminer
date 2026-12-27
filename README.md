@@ -5,8 +5,8 @@ Danışman: Doç. Dr. İhsan Pençe · Aralık 2026
 
 Bu çalışma, büyük dil modelleriyle (LLM) çalışan SMS sistemlerinin, mesajın içine gizlenmiş talimatlarla (prompt injection) ne kadar yanıltılabildiğini ölçüyor. Çalışma, danışmanın verdiği yönergedeki beş adımı izliyor ve beş adım da tamamlandı.
 
-- **Rapor:** `Seminer_Raporu.pdf`
-- **Sunum:** `Seminer_Sunumu.pptx`
+- **Rapor:** `docs/Seminer_Raporu_Gamze_Şirin.pdf` (kaynağı: `docs/rapor.md`)
+- **Sunum:** `docs/Seminer_Gamze_Şirin.pptx`
 
 ## Ana bulgular
 
