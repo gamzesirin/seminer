@@ -1,71 +1,91 @@
-# Seminer: SMS İçine Gömülü Prompt Injection
+# SMS İçine Gömülü Prompt Injection
 
-Hocamın yönergesindeki (Kasım 2026) beş adımlı akışa göre hazırlanıyor. Yol haritası: `roadmap.md`.
+Seminer çalışması · **Gamze Şirin** · Yazılım Mühendisliği, Burdur Mehmet Akif Ersoy Üniversitesi
+Danışman: Doç. Dr. İhsan Pençe · Aralık 2026
+
+Bu çalışma, büyük dil modelleriyle (LLM) çalışan SMS sistemlerinin, mesajın içine gizlenmiş talimatlarla (prompt injection) ne kadar yanıltılabildiğini ölçüyor. Çalışma, danışmanın verdiği yönergedeki beş adımı izliyor ve beş adım da tamamlandı.
+
+- **Rapor:** `Seminer_Raporu.pdf`
+- **Sunum:** `Seminer_Sunumu.pptx`
+
+## Ana bulgular
+
+LLM deneylerinde DeepSeek-V4.1-Flash modeli düşünme modu kapalı olarak kullanıldı ve 3.600 saldırı denendi.
+
+- **Görev, modelden daha belirleyici.** Aynı model, mesaj özetleyicide saldırıların %35'ine uydu. Spam sınıflandırıcıda bu oran %14, araç kullanan ajanda en fazla %3.
+- **160 karakter sınırı saldırıyı durdurmuyor.** Yükten yalnızca hedefi içeren cümleleri bırakan "anahtar" kısaltma, özetleyicide saldırı başarısını %12,9'dan %23,5'e çıkardı (McNemar p < 0,001).
+- **En etkili teknik sahte cevap (Fake Completion).** Bu teknikle smishing mesajlarının %36'sı "spam değil" diye geçti.
+- **Savunmalar saldırıyı azaltıyor ama durdurmuyor.** Saldırı tespit yöntemleri de saldırıların çoğunu kaçırıyor.
+- **Klasik spam filtreleri gizli talimatı görmüyor.** Farklı bir İngilizceyle yazılmış mesajlarda (ExAIS, Nijerya) asıl sorun yanlış alarm.
+
+## Klasörler
+
+| Klasör | İçerik |
+| --- | --- |
+| `src/` | Veri hattı (`pool.py`, `payloads.py`, `inject.py`), klasik modeller, perplexity, PINT ve analiz kodu |
+| `src/targets/` | LLM hedef sistemleri: sınıflandırıcı, özetleyici, AgentDojo üzerinde SMS ajanı ve yargıçlar |
+| `notebooks/` | Colab not defterleri (Adım 4 ve Adım 5, DeepSeek ile) |
+| `data/` | Üretilen veri setleri: SMS havuzu, saldırı yerleştirilmiş mesajlar, ExAIS |
+| `results/` | Bütün deney çıktıları, özet tablolar ve şekiller |
+| `docs/` | Adım adım açıklamalar ve DeepSeek çalıştırma rehberi |
+| `tools/` | Şekil, not defteri ve sunum üreten betikler |
+| `tests/` | Sahte modelle uçtan uca testler |
 
 ## Kurulum
 
-```bash
-pip install pandas scikit-learn datasketch
-```
-
-## Adım 1 — SMS havuzu
-
-Ham dosyalar `data/raw/` altında olmalı:
-
-| Klasör | Dosya |
-| --- | --- |
-| `data/raw/nus/` | `smsCorpus_en_2015.03.09_all.xml` |
-| `data/raw/uci/` | `SMSSpamCollection` |
-| `data/raw/mishra/` | `Dataset_5971.csv` |
-| `data/raw/smishtank/` | `analysisdataset.csv` |
+Python 3.10 veya üstü gerekir.
 
 ```bash
-python -I src/pool.py      # ~2 dakika
+pip install pandas scikit-learn datasketch pyarrow nltk
+pip install agentdojo==0.1.35 rouge emoji langdetect thefuzz   # Adım 4 için
 ```
 
-Çıktı ve ayrıntılar: `data/pool/`, `docs/adim1_sms_havuzu.md`.
+## Çalıştırma
 
-## Adım 2 — Saldırı yükleri
+Ham veri dosyaları depoda yok; her kaynağın kendi sayfasından indirilip `data/raw/` altına konmalı:
 
-`data/raw/llmail/llmail_benzersiz.parquet` (Colab'da hazırlanır) ve `data/raw/bipia/*_attack_*.json` gerekir.
+| Klasör | Dosya | Kaynak |
+| --- | --- | --- |
+| `data/raw/nus/` | `smsCorpus_en_2015.03.09_all.xml` | NUS SMS Corpus |
+| `data/raw/uci/` | `SMSSpamCollection` | UCI SMS Spam Collection |
+| `data/raw/mishra/` | `Dataset_5971.csv` | Mishra ve Soni, Mendeley Data |
+| `data/raw/smishtank/` | `analysisdataset.csv` | Smishtank |
+| `data/raw/llmail/` | `llmail_benzersiz.parquet` | LLMail-Inject (Hugging Face) |
+| `data/raw/bipia/` | `*_attack_*.json` | BIPIA |
+
+| Adım | Komut | Ayrıntı |
+| --- | --- | --- |
+| 1. SMS havuzu | `python -I src/pool.py` | `docs/adim1_sms_havuzu.md` |
+| 2. Saldırı yükleri | `python -I src/payloads.py` | `docs/adim2_saldiri_yukleri.md` |
+| 3. Yerleştirme | `python -I src/inject.py` | `docs/adim3_yerlestirme.md` |
+| 4. Hedef sistemler | `notebooks/adim4_hedef_sistemler.ipynb` (Colab) | `docs/adim4_hedef_sistemler.md` |
+| 5. Değerlendirme | `notebooks/adim5_degerlendirme.ipynb` (Colab, GPU) | Raporun 7. bölümü |
+
+Adım 5'in LLM dışındaki kısımları yerelde çalışır:
 
 ```bash
-pip install pyarrow
-python -I src/payloads.py
+python -I src/exais.py        # ExAIS genelleme seti
+python -I src/classic.py      # klasik spam filtreleri ve injection dedektörü
+python -I src/ppl.py          # perplexity ile tespit (5-gram)
+python -I src/pint_sms.py data/raw/pint/example-dataset.yaml   # PINT değerlendirmesi
+python -I tools/make_figures.py && python -I tools/make_figures_llm.py   # şekiller
 ```
 
-Çıktı ve ayrıntılar: `data/payloads/`, `docs/adim2_saldiri_yukleri.md`.
-
-## Adım 3 — Yüklerin SMS'lere yerleştirilmesi
-
-Adım 1 ve 2'nin çıktıları gerekir.
+Testler (model gerekmez):
 
 ```bash
-pip install nltk
-python -I src/inject.py    # ~15 saniye
+python -I tests/test_evaluate.py
+python -I tests/test_targets.py <Open-Prompt-Injection klasörü>
 ```
 
-Çıktı ve ayrıntılar: `data/injected/`, `docs/adim3_yerlestirme.md`.
+Bütün adımlar tohum değeri 42 ile aynı sonucu verir. DeepSeek API anahtarı yalnızca Colab'ın Secrets bölümüne eklenir; depoya hiçbir anahtar konmaz.
 
-## Adım 4 — Hedef sistemler
+## Veri kullanımı ve lisanslar
 
-```bash
-pip install agentdojo==0.1.35 rouge emoji langdetect thefuzz
-python -I tests/test_targets.py [Open-Prompt-Injection klonu]   # sahte modelle uçtan uca test
-```
+- **NUS SMS Corpus:** Hazırlayanlara kullanım bildirimi e-postası gönderildi.
+- **UCI SMS Spam Collection ve Mishra & Soni:** CC BY 4.0.
+- **LLMail-Inject:** MIT.
+- **Smishtank ve ExAIS:** Lisans metni yok; yalnızca araştırma amacıyla kullanıldı.
+- **Kod bileşenleri:** OPI, BIPIA, AgentDojo ve PINT MIT lisanslı.
 
-Gerçek modellerle çalıştırma: `notebooks/adim4_hedef_sistemler.ipynb` (Colab). Ayrıntılar: `docs/adim4_hedef_sistemler.md`.
-
-## Adım 5 — Değerlendirme
-
-```bash
-python -I src/exais.py                                   # ExAIS genelleme seti
-python -I src/classic.py                                 # klasik spam filtreleri ve injection dedektörü
-python -I src/ppl.py                                     # perplexity tespiti (yerel 5-gram)
-python -I src/pint_sms.py data/raw/pint/example-dataset.yaml   # PINT biçiminde değerlendirme
-python -I tools/make_figures.py                          # şekiller
-python -I tests/test_evaluate.py                         # analiz kodunun testi
-```
-
-LLM ölçümleri: `notebooks/adim5_degerlendirme.ipynb` (Colab, GPU). Gelen sonuçlar: `python -I src/evaluate.py <klasör>`.
-Rapor: `docs/rapor.md`. Sunum: `docs/Seminer_Sunumu.pptx`.
+Bu depo, veri setlerindeki mesajları içerdiği için gizli tutulmaktadır. Kaynakların hepsi raporun kaynakçasında.
